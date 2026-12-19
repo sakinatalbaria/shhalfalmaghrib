@@ -30,6 +30,9 @@
 .src a{color:var(--red);text-decoration:none;border-bottom:1px solid currentColor}
 .note{color:var(--dim);font-size:.92rem;margin:1.6rem 0 0;max-width:52ch}
 .watch{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.8rem}
+.chain-h{font-family:var(--disp);font-size:clamp(1.15rem,2.6vw,1.45rem);margin:2.6rem 0 .5rem}
+.chain-p{color:var(--dim);margin:0 0 1rem;font-size:.98rem}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 </style>
 </head>
 <body>
@@ -51,6 +54,17 @@
     <div><dt>الثمن فالرف</dt><dd>من 12 حتى 13 درهم</dd></div>
     <div class="big"><dt>الفرق</dt><dd>من 4 حتى 6,5 مرات</dd></div>
   </dl>
+
+  <h2 class="chain-h">كيفاش كيتفرقو 4 دراهم</h2>
+  <p class="chain-p">مجلس المنافسة كيقسّم ثمن الرف على أربعة أجزاء، وهادشي معطيات 2021:</p>
+  <dl class="nums">
+    <div><dt>الفلاح</dt><dd><span class="ltr">1,15</span> درهم · <span class="ltr">28,75%</span></dd></div>
+    <div><dt>تاجر الجملة</dt><dd><span class="ltr">0,60</span> درهم · <span class="ltr">15%</span></dd></div>
+    <div><dt>الوسيط</dt><dd><span class="ltr">1,15</span> درهم · <span class="ltr">28,75%</span></dd></div>
+    <div><dt>تاجر التقسيط</dt><dd><span class="ltr">1,10</span> درهم · <span class="ltr">27,5%</span></dd></div>
+    <div class="big"><dt>مجموع الأجزاء اللي كتزيد على ثمن الفلاح</dt><dd><span class="ltr">2,85</span> درهم من <span class="ltr">4</span> دراهم</dd></div>
+  </dl>
+  <p class="note">المصدر كيكتب الأربعة أجزاء واحد بواحد، وما كيكتبش المجموع. المجموع هنا محسوب من الأجزاء: 0,60 + 1,15 + 1,10 = 2,85 درهم.</p>
 
   <div class="src">
     <p><b>المصدر:</b> مجلس المنافسة، رأي 2024، صفحة 99، معطيات 2021.</p>
